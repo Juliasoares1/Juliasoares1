@@ -1,16 +1,20 @@
-## Hi there 👋
+# Julia Soares
+### Computer Science | Data & Automation | Systems Integration
 
-<!--
-**Juliasoares1/Juliasoares1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Technology professional focused on data solutions, process automation and systems integration.
 
-Here are some ideas to get you started:
+### Tech Stack
+`Python` `SQL` `Oracle` `PostgreSQL` `REST APIs` `Git` `GitHub` `Artificial Intelligence`
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Featured Projects
+
+| Project | Description | Technologies |
+|---|---|---|
+| Python ETL Pipeline | Data extraction, transformation and loading automation. | Python, SQL, APIs |
+| Data Analytics | Data analysis, SQL queries and business insights. | Python, SQL, PostgreSQL |
+| Process Automation | Automated routines for data validation and file processing. | Python, Pandas |
+| REST API Integration | Data integration and synchronization between systems. | Python, REST API, JSON |
+| AI Data Assistant | AI-powered data analysis and insights. | Python, Claude API, SQL |
+
+### Currently Exploring
+AI Integration · Claude API · MCP · Intelligent Automation
